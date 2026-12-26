@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Chelsea Toni</title>
+  <meta name="description" content="Chelsea Toni — New York-based artist and designer." />
+  <link rel="icon" href="assets/favicon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Anton&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body data-page="home">
+
+  <div class="swipe" id="swipe" aria-hidden="true"></div>
+  <script>try{if(sessionStorage.getItem("swipe"))document.documentElement.classList.add("swipe-arrive")}catch(e){}</script>
+
+  <header class="nav" id="nav">
+    <nav class="nav-inner" aria-label="Main">
+      <ul class="links" id="links">
+        <li><a class="tag" href="design.html">Design</a></li>
+        <li><a class="tag" href="illustration.html">Illustration</a></li>
+        <li><a class="tag" href="about.html">About</a></li>
+        <li><a class="tag" href="resume.html">Resume</a></li>
+        <li class="nav-icon"><a class="tag icon" href="https://www.instagram.com/chelstonii/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r="1" fill="currentColor" stroke="none"/></svg></a></li>
+        <li class="nav-icon"><a class="tag icon" href="mailto:chelseanorth90@gmail.com" aria-label="Email"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.5 7 8.5 6.5L20.5 7"/></svg></a></li>
+      </ul>
+      <button class="tag menu-btn" id="menuBtn" aria-expanded="false" aria-controls="links">Menu</button>
+    </nav>
+  </header>
+
+  <!-- Logo -->
+  <a class="logo" id="logo" href="index.html" aria-label="Chelsea Toni — home">
+    <span class="logo-inner">
+      <img class="logo-base" id="logoBase" src="assets/logo-sticker.png" alt="Chelsea Toni" width="1400" height="1027" />
+      <span class="flap-shadow" aria-hidden="true">
+        <img class="flap" id="logoFlap" src="assets/logo-sticker-back.png" alt="" />
+      </span>
+    </span>
+  </a>
+
+  <main>
+    <section class="hero" aria-hidden="true">
+      <span class="scroll-cue" id="scrollCue">Scroll</span>
+    </section>
+
+    <section class="intro page" aria-label="Introduction">
+      <p class="intro-text">Chelsea Toni is a graphic designer studying at St. John&rsquo;s University, with a focus on UX/UI, product and digital design.</p>
+    </section>
+
+    <section class="featured page" id="design-work" aria-labelledby="design-h">
+      <h2 class="group-label" id="design-h">Design projects</h2>
+      <div class="cards">
+      <a class="card" href="abstract.html" style="--tilt:-1deg">
+        <span class="card-img"><img src="assets/abstract/cover.jpg" alt="Abstract: The Art of Design poster with a camera bursting out of a Netflix post" /></span>
+        <span class="card-cap">
+          <span class="card-title">Abstract</span>
+          <span class="card-sub">Netflix poster concepts &middot; Key art</span>
+        </span>
+      </a>
+        <a class="card" href="typography.html" style="--tilt:1deg">
+        <span class="card-img"><img src="assets/typography/cover.jpg" alt="Busy Bees: a hardcover book in orange and white with a yellow and black title label" /></span>
+        <span class="card-cap">
+          <span class="card-title">Typography</span>
+          <span class="card-sub">Editorial &amp; poster design &middot; Busy Bees, Dada Manifesto, Garden of Memory</span>
+        </span>
+      </a>
+      <a class="card" href="dracula.html" style="--tilt:1.2deg">
+        <span class="card-img"><img src="assets/dracula/dracula-front.jpg" alt="Dracula by Tame Impala: vinyl sleeve with fangs" /></span>
+        <span class="card-cap">
+          <span class="card-title">Dracula</span>
+          <span class="card-sub">Tame Impala &middot; Vinyl packaging concept</span>
+        </span>
+      </a>
+      <a class="card" href="volume.html" style="--tilt:-1.2deg">
+        <span class="card-img"><img src="assets/volume/volume-cover.jpg" alt="VOLUME: the logo and the headphone app on a blue background" /></span>
+        <span class="card-cap">
+          <span class="card-title">VOLUME</span>
+          <span class="card-sub">Headphone brand &middot; Identity &amp; app design</span>
+        </span>
+      </a>
+      <a class="card" href="logo.html" style="--tilt:1deg">
+        <span class="card-img"><img src="assets/logo/logo-cover.jpg" alt="The Chelsea Toni logo on a red background" /></span>
+        <span class="card-cap">
+          <span class="card-title">Chelsea Toni logo</span>
+          <span class="card-sub">Personal brand &middot; Logo design</span>
+        </span>
+      </a>
+
+      </div>
+    </section>
+
+    <section class="featured page" id="client-work" aria-labelledby="feat-h">
+      <h2 class="group-label" id="feat-h">Client work</h2>
+      <div class="cards">
+      <a class="card" href="cest-la-vie.html" style="--tilt:-1deg">
+        <span class="card-img"><img src="assets/work/cest-la-vie-cover.jpg" alt="C'est la Vie cover art: an orange mountain ridge against a blue sky" /></span>
+        <span class="card-cap">
+          <span class="card-title">C'est la Vie</span>
+          <span class="card-sub">The Grinns &middot; Cover art</span>
+        </span>
+      </a>
+      <a class="card" href="https://bnsjournal.com" target="_blank" rel="noopener" style="--tilt:1.2deg">
+        <span class="card-img is-soon" role="img" aria-label="BNS Journal logo, in progress"><span class="soon-mark">B<span>N</span>S</span><span class="soon-note">Logo in progress</span></span>
+        <span class="card-cap">
+          <span class="card-title">BNS Journal</span>
+          <span class="card-sub">UX design &amp; illustration &middot; Ongoing</span>
+        </span>
+      </a>
+      <a class="card" href="https://www.mariciajosephs.com/" target="_blank" rel="noopener" style="--tilt:-1.2deg">
+        <span class="card-img is-soon" role="img" aria-label="Maricia Josephs logo, in progress"><span class="soon-mark">M<span>J</span></span><span class="soon-note">Logo in progress</span></span>
+        <span class="card-cap">
+          <span class="card-title">Maricia Josephs</span>
+          <span class="card-sub">Logo design &middot; In progress</span>
+        </span>
+      </a>
+      </div>
+
+      <div class="more">
+        <p class="more-note">More of my work</p>
+        <a class="tag big" href="illustration.html">Illustration &amp; paintings &rarr;</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="foot-inner">
+      <p class="foot-title">Let&rsquo;s talk.</p>
+      <ul class="foot-links">
+        <li><a href="https://www.instagram.com/chelstonii/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r="1" fill="currentColor" stroke="none"/></svg>Instagram</a></li>
+        <li><a href="mailto:chelseanorth90@gmail.com"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.5 7 8.5 6.5L20.5 7"/></svg>Email</a></li>
+      </ul>
+      <p class="foot-copy">&copy; 2026 Chelsea Toni</p>
+    </div>
+  </footer>
+
+
+  <script src="script.js"></script>
+</body>
+</html>
