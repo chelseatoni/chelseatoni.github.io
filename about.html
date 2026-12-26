@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>About — Chelsea Toni</title>
+  <meta name="description" content="About Chelsea Toni: New York-based artist and designer." />
+  <link rel="icon" href="assets/favicon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Anton&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body data-page="about">
+
+  <!-- red page-swipe used between pages -->
+  <div class="swipe" id="swipe" aria-hidden="true"></div>
+  <script>try{if(sessionStorage.getItem("swipe"))document.documentElement.classList.add("swipe-arrive")}catch(e){}</script>
+
+  <header class="nav" id="nav">
+    <nav class="nav-inner" aria-label="Main">
+      <ul class="links" id="links">
+        <li><a class="tag" href="design.html">Design</a></li>
+        <li><a class="tag" href="illustration.html">Illustration</a></li>
+        <li><a class="tag" href="about.html" aria-current="page">About</a></li>
+        <li><a class="tag" href="resume.html">Resume</a></li>
+        <li class="nav-icon"><a class="tag icon" href="https://www.instagram.com/chelstonii/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r="1" fill="currentColor" stroke="none"/></svg></a></li>
+        <li class="nav-icon"><a class="tag icon" href="mailto:chelseanorth90@gmail.com" aria-label="Email"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.5 7 8.5 6.5L20.5 7"/></svg></a></li>
+      </ul>
+      <button class="tag menu-btn" id="menuBtn" aria-expanded="false" aria-controls="links">Menu</button>
+    </nav>
+  </header>
+
+  <a class="logo" id="logo" href="index.html" aria-label="Chelsea Toni — home">
+    <span class="logo-inner">
+      <img class="logo-base" id="logoBase" src="assets/logo-sticker.png" alt="Chelsea Toni" width="1400" height="1027" />
+      <span class="flap-shadow" aria-hidden="true">
+        <img class="flap" id="logoFlap" src="assets/logo-sticker-back.png" alt="" />
+      </span>
+    </span>
+  </a>
+
+  <main class="page">
+    <div class="about-top">
+      <div class="about-photo">
+        <img src="assets/about-photo.jpg" alt="Portrait of Chelsea Toni in a pink top, seated in front of a fern" width="1024" height="768" />
+      </div>
+      <div class="about-bio">
+        <h1 class="about-h">Hello, I&rsquo;m Chelsea. Nice to meet you!</h1>
+        <p class="about-lead">I&rsquo;m a designer and illustrator based in New York, currently studying for a BFA in Graphic Design at St. John&rsquo;s University. I care about design that is clear and expressive, whether that is an app interface, a brand identity or a poster.</p>
+        <p class="about-lead">My work starts with a simple question: who is this for, and how should it make them feel? That thinking helped shape some of my projects like <a class="about-link" href="volume.html">VOLUME</a>, a conceptual headphone brand and app and my poster series for <a class="about-link" href="abstract.html"><em>Abstract: The Art of Design</em></a>.
+           It also guides my client work with <a class="about-link" href="cest-la-vie.html">The Grinns</a>, <a class="about-link" href="https://bnsjournal.com" target="_blank" rel="noopener">BNS Journal</a> and <a class="about-link" href="https://www.mariciajosephs.com/" target="_blank" rel="noopener">Maricia Josephs</a>.</p>
+        <p class="about-lead">Illustration is where I began, and it still informs how I approach layout, color and type. Outside of class you can find me painting or listening to far too much music.</p>
+        <p class="about-links"><a class="tag" href="resume.html">View my resume &rarr;</a> <a class="tag" href="mailto:chelseanorth90@gmail.com">Email me</a></p>
+      </div>
+    </div>
+
+    <section class="about-lists" aria-label="Services and collaborations">
+      <div class="about-list">
+        <h2 class="group-label">What I can help with</h2>
+        <ul>
+          <li>UX/UI & product design</li>
+          <li>Brand & visual identity</li>
+          <li>Typography & layout</li>
+          <li>Motion graphics</li>
+          <li>Digital illustration</li>
+        </ul>
+      </div>
+      <div class="about-list">
+        <h2 class="group-label">Clients and collaborators</h2>
+        <ul>
+          <li><a class="about-link" href="cest-la-vie.html">The Grinns</a></li>
+          <li><a class="about-link" href="https://bnsjournal.com" target="_blank" rel="noopener">BNS Journal</a></li>
+          <li><a class="about-link" href="https://www.mariciajosephs.com/" target="_blank" rel="noopener">Maricia Josephs</a></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="res-sec" aria-labelledby="r-edu">
+      <h2 class="group-label" id="r-edu">Education</h2>
+      <div class="res-item">
+        <div class="res-head"><h3>St. John&rsquo;s University</h3><span>New York, NY</span></div>
+        <p class="res-role">BFA in Graphic Design</p>
+        <p class="res-date">Expected June 2028</p>
+        <p class="res-note">3.6 GPA &middot; Dean&rsquo;s List, 2024&ndash;2026</p>
+      </div>
+    </section>
+
+    <section class="res-sec" aria-labelledby="r-course">
+      <h2 class="group-label" id="r-course">Relevant coursework</h2>
+      <ul class="res-chips">
+        <li>Typography</li><li>Interaction Design</li><li>Motion Graphics</li><li>Foundation Design</li><li>Anatomy &amp; Figure Drawing</li><li>Three-Dimensional Design</li>
+      </ul>
+    </section>
+
+    <section class="res-sec" aria-labelledby="r-skills">
+      <h2 class="group-label" id="r-skills">Design &amp; technical skills</h2>
+      <dl class="res-skills">
+        <div><dt>UX/UI design</dt><dd>Wireframing, prototyping, user research, responsive web design, interaction design and visual communication</dd></div>
+        <div><dt>Tools</dt><dd>Figma, FigJam, Miro, Adobe Suite (Illustrator, InDesign, Photoshop, After Effects), Flora AI, Figma AI</dd></div>
+        <div><dt>Coding</dt><dd>HTML, CSS</dd></div>
+        <div><dt>Additional</dt><dd>Digital illustration, typography, motion graphics, social media content creation, Microsoft Suite</dd></div>
+      </dl>
+    </section>
+
+    <section class="res-sec" aria-labelledby="r-work">
+      <h2 class="group-label" id="r-work">Work experience</h2>
+
+      <div class="res-item">
+        <div class="res-head"><h3>Yeh Art Gallery</h3><span>Queens, New York</span></div>
+        <p class="res-role">Gallery Assistant</p>
+        <p class="res-date">December 2024 &ndash; Present</p>
+        <ul class="res-list">
+          <li>Support exhibition development, gallery operations and visitor engagement.</li>
+          <li>Provide customer service, assist with exhibitions and maintain the gallery space.</li>
+          <li>Handle artwork coming in and out of the gallery and keep the space tidy and organized.</li>
+          <li>Contribute to the gallery&rsquo;s social media and promotional efforts.</li>
+        </ul>
+      </div>
+
+      <div class="res-item">
+        <div class="res-head"><h3>Us Beauty Mart</h3><span>Atlanta, Georgia</span></div>
+        <p class="res-role">Sales Associate</p>
+        <p class="res-date">February 2024 &ndash; May 2024</p>
+        <ul class="res-list">
+          <li>Assisted customers with product selection, purchases and returns.</li>
+          <li>Maintained a tidy shopping environment by restocking products and reorganizing shelves.</li>
+        </ul>
+      </div>
+
+      <div class="res-item">
+        <div class="res-head"><h3>Evolving Learning Academy</h3><span>Atlanta, Georgia</span></div>
+        <p class="res-role">Teacher Assistant</p>
+        <p class="res-date">August 2023 &ndash; January 2024</p>
+        <ul class="res-list">
+          <li>Helped conduct daily lessons, teaching children critical language, motor and social skills.</li>
+          <li>Collaborated with parents on their children&rsquo;s progress and ensured parent satisfaction.</li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="foot-inner">
+      <p class="foot-title">Let&rsquo;s talk.</p>
+      <ul class="foot-links">
+        <li><a href="https://www.instagram.com/chelstonii/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r="1" fill="currentColor" stroke="none"/></svg>Instagram</a></li>
+        <li><a href="mailto:chelseanorth90@gmail.com"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.5 7 8.5 6.5L20.5 7"/></svg>Email</a></li>
+      </ul>
+      <p class="foot-copy">&copy; 2026 Chelsea Toni</p>
+    </div>
+  </footer>
+
+
+  <script src="script.js"></script>
+</body>
+</html>
